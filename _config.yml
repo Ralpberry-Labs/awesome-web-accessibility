@@ -1,0 +1,6 @@
+title: "Awesome Web Accessibility: The 2027 Guide to a11y, WCAG 2.2, Checklists and Testing Tools"
+description: "Awesome web accessibility (a11y): WCAG 2.2 explained, practical checklist, automated and manual testing tools, screen readers, accessible components, CI testing with axe, and 2026 laws (EAA, ADA Title II, Section 508)."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
