@@ -366,6 +366,7 @@ WCAG applies to mobile apps too; the W3C note [Guidance on Applying WCAG 2.2 to 
 
 - [W3C: Images tutorial and alt decision tree](https://www.w3.org/WAI/tutorials/images/decision-tree/) - decide what alt text an image needs
 - [W3C: Making Audio and Video Media Accessible](https://www.w3.org/WAI/media/av/) - captions, transcripts, audio description
+- [Add WebVTT captions to HTML video](https://kit.chcbz.net/caption-preflight/webvtt-for-html-video.html) - a worked SRT-to-WebVTT example with checks for track configuration, MIME type and cross-origin loading
 - [WebAIM: Writing clearly and simply](https://webaim.org/techniques/writing/) - plain-language guidance
 - [Plain Language guidelines (US)](https://www.plainlanguage.gov/guidelines/) - federal plain language guidelines
 - [WebAIM: PDF accessibility](https://webaim.org/techniques/acrobat/) - PDFs are a major barrier; in WebAIM's 2026 screen reader survey, 85.6% of respondents said PDFs are likely to cause significant problems. Prefer HTML.
