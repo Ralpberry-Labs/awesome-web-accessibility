@@ -243,6 +243,7 @@ Automated tools typically find only a portion of WCAG issues; Deque, the maker o
 | [ARC Toolkit](https://www.tpgi.com/arc-platform/arc-toolkit/) | Chrome extension | Free (TPGi) | Strong on ARIA and structure |
 | [Chrome DevTools accessibility pane](https://developer.chrome.com/docs/devtools/accessibility/reference) | Built in | Free | Inspect the accessibility tree and computed names |
 | [Firefox Accessibility Inspector](https://firefox-source-docs.mozilla.org/devtools-user/accessibility_inspector/) | Built in | Free | Accessibility tree, simulators, tab order overlay |
+| [Prism](https://thamaraiselvans2005.github.io/prism/) | Interactive browser demo | Free, open source | Compare single-line and wrapping checkout labels across five languages at enlarged text sizes |
 | [Polypane](https://polypane.app/) | Developer browser | **Paid** | Many viewports at once plus accessibility overlays |
 
 ### Site-wide scanners
